@@ -1,0 +1,10 @@
+{
+  "name": "DesignDiff Pro",
+  "description": "An AI-powered design-to-code audit tool that compares mobile/web screenshots with Figma designs, highlighting pixel-perfect discrepancies and generating detailed Excel reports.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
